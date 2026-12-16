@@ -1,0 +1,61 @@
+Part 1: What Was Learned 
+
+Secure Baselines & Hardening: Standardized secure baselines (such as CIS Benchmarks and DISA STIGs) establish minimum security configurations for operating systems, networks, and applications. Hardening mitigates risk by changing default credentials, disabling unneeded services and ports, enforcing least privilege, and using secure management protocols like SSH and HTTPS. 
+
+Wireless Security & Encryption: Proper WAP placement, site surveys, and heat maps optimize coverage while reducing vulnerability to rogue access points. Modern wireless networks rely on WPA3, which utilizes AES-GCM encryption, Simultaneous Authentication of Equals (SAE) via the Dragonfly handshake to prevent offline dictionary attacks, and Wi-Fi Easy Connect (DPP) to securely onboard devices without vulnerable WPS PINs. 
+
+Enterprise Authentication: Corporate Wi-Fi relies on 802.1X port-based access control with RADIUS authentication servers and EAP protocols (e.g., EAP-TLS, PEAP) to enforce unique user credentials and dynamic session keys. 
+
+Network Access Control (NAC): NAC evaluates endpoint compliance (patch level, OS version, antivirus status) before granting network entry. It dynamically assigns non-compliant or guest endpoints to isolated quarantine VLANs using persistent/nonpersistent software agents or agentless scanners. 
+
+Perimeter Security & Screened Subnets: Network firewalls process access control list (ACL) rules top-to-bottom with a default implicit deny rule. Screened subnets (DMZs) isolate public-facing servers (web, mail, DNS) between two firewalls to prevent external compromises from reaching sensitive internal systems. 
+
+Intrusion Detection & Prevention Systems (IDS/IPS): IDS platforms (e.g., Snort, OSSEC) inspect traffic passively to generate alerts, while IPS engines (e.g., Suricata) actively block malicious packets. Detection methodologies combine signature-based matching with behavioral/anomaly analytics (UEBA and NTA). 
+
+Web Filtering: Web filters (agent-based or centralized proxy servers) block access to harmful or inappropriate websites using URL scanning, content categorization, and reputation-based scoring. 
+
+
+Part 2: Practical Steps for a Cybersecurity Analyst 
+
+Establish & Automate Secure Baselines: Select secure baselines aligned with organizational risk profiles and compliance standards (e.g., CIS, NIST 800-53, PCI DSS). Automate baseline enforcement using configuration tools like Group Policy, Ansible, Puppet, or Chef. 
+
+Harden Network & Server Devices: Audit all routers, switches, and servers to change default administrative credentials, close unused interfaces, enforce SSH/HTTPS, and configure port security. 
+
+Conduct Wireless Surveys & Audit Encryption: Perform site surveys using Wi-Fi analyzers to map signal heat maps and remove coverage dead zones. Migrate wireless infrastructure to WPA3-Enterprise or WPA3-SAE, disable legacy WPS, and continuously check for rogue APs. 
+
+Deploy RADIUS Enterprise Authentication: Integrate 802.1X RADIUS authentication with central user directories, enforcing strong EAP methods (EAP-TLS or PEAP) for granular tracking and automated key rotation. 
+
+Implement Network Access Control (NAC): Enforce NAC compliance policies for internal, BYOD, and IoT devices; configure dynamic VLAN assignment to automatically shift non-compliant endpoints to quarantine VLANs. 
+
+Configure & Test Firewall ACLs: Structure firewall rules sequentially from most specific to least specific, ending with an explicit/implicit deny all rule. Restrict inbound traffic to essential ports (e.g., 80, 443) and block outgoing SMTP (port 25) to prevent spam dissemination. 
+
+Architect Screened Subnets: Place internet-accessible servers (web, DNS, email) into a screened subnet between dual firewalls, restricting inbound traffic to internal zones. 
+
+Deploy & Fine-Tune IDS/IPS Inspection: Deploy NIDS/NIPS (Suricata, Snort) and HIDS (OSSEC); analyze threat alerts via integrated platforms like Security Onion and conduct trend analysis to reduce false positives. 
+
+Enforce Web Content Filtering: Implement proxy or agent-based web filters to restrict dangerous URL categories, enforce DLP block rules (e.g., blocking .exe downloads), and inspect web traffic. 
+
+Perform Continuous SCAP Auditing & Patching: Use SCAP-compliant tools (e.g., OpenSCAP, SCC, CIS-CAT Pro) to continuously measure compliance against baselines and automate patch deployment. 
+
+
+Part 3: Business Value 
+
+Reduces Cyber Risk & Prevents Breaches: Device hardening, baseline enforcement, and screened subnets significantly reduce the overall attack surface and prevent unauthorized access to critical networks. 
+
+Ensures Regulatory Compliance: Adhering to established benchmarks (CIS, STIGs) helps fulfill contractual, industry, and legal mandates (e.g., PCI DSS, SOX, NIST), protecting the business from costly regulatory penalties. 
+
+Protects Sensitive Data & Intellectual Property: Enterprise 802.1X authentication, WPA3 encryption, and proxy-based DLP guard confidential data against interception, credential theft, and unauthorized leakage. 
+
+Maintains Business Continuity & Uptime: Proactive IPS threat blocking, firewall segmentation, and NAC quarantine prevent malware propagation and DDoS attacks from disrupting operational continuity. 
+
+Improves Operational IT Efficiency: Automated baseline management (Group Policy, Ansible) and continuous SCAP auditing streamline system administration and reduce manual workload. 
+
+Secures Remote & BYOD Workforces: Agent-based web filtering and NAC policy enforcement maintain consistent protection for remote workers, mobile devices, and IoT hardware regardless of their network connection. 
+
+Preserves Brand Reputation & Trust: Continuous IDS/IPS monitoring and proactive threat mitigation protect customer data and uphold public trust in company operations. 
+
+Optimizes IT Investments via Trend Analysis: Analyzing security trends highlights systemic vulnerabilities, ensuring security budgets are spent effectively on high-priority tools and training. 
+
+Boosts Employee Productivity: Web filtering restricts access to non-work-related or inappropriate sites while mitigating risks associated with accidental malware downloads. 
+
+Delivers Complete Auditing & Accountability: Centralized RADIUS and proxy logs provide granular user tracking, enabling rapid forensic response and accountability during security audits.
