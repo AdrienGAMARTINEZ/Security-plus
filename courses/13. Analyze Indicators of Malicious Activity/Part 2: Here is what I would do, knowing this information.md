@@ -1,4 +1,4 @@
-Part 2: What i would do knowing these informations
+Part 2: Here is what I would do, knowing this information
 
 Deploy behavior-based endpoint protection (EDR) to detect fileless malware, memory-resident shellcode, and unauthorized system tool execution.
 
