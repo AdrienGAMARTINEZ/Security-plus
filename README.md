@@ -40,5 +40,5 @@ The course material was divided in 16 chapters:
 
 I divided my thinking on each chapter in 3 parts:
 - What i learned.
-- What i would do knowing these informations.
+- Here is what I would do, knowing this information.
 - The value for the business. 
