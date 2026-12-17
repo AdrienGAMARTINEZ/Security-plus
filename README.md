@@ -6,7 +6,7 @@ To prepare myself, I decided to buy the complete bundle from the CompTIA Securit
 
 The course material was divided in 16 chapters: 
 
-- [Fundamental Security Concepts](courses/1.%20Fundamental%20Security%20Concepts.md)
+- [Fundamental Security Concepts](courses/1.%20Fundamental%20Security%20Concepts)
 
 - [Threat Types](courses/2.%20Threat%20Types.md)
 
