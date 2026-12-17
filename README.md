@@ -39,6 +39,6 @@ The course material was divided in 16 chapters:
 - [16.Summarize Data Protection and Compliance Concepts](courses/16.%20Summarize%20Data%20Protection%20and%20Compliance%20Concepts)
 
 I divided my thinking  in these chapters in 3 parts:
-- what i learned
-- what i would do knowing these informations
-- the value for the business. 
+- What i learned.
+- What i would do knowing these informations.
+- The value for the business. 
