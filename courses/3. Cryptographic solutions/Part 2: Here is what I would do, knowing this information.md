@@ -1,1 +1,7 @@
+Part 2: Here is what I would do, knowing this information
 
+Enforce Standardized Cryptographic Policies: A cybersecurity analyst must establish mandatory cipher standards across the organization, enforcing AES-128/256 for bulk storage, RSA 2,048-bit or ECC 256-bit for asymmetric operations, and SHA-256 for integrity hashing. Analysts should mandate Perfect Forward Secrecy (ECDHE) for transport security (TLS/IPsec) to ensure session keys remain ephemeral and isolated from future private key compromises.
+
+Implement Rigorous PKI & Lifecycle Management: Analysts must formalize CSR submission procedures, ensure SAN fields list all domain/subdomain attributes correctly, and phase out legacy Common Name validations. They need to establish automated certificate revocation monitoring via OCSP/CRL endpoints and enforce key renewal schedules. Furthermore, key storage should be moved off general file systems onto dedicated cryptoprocessors (TPMs or rack-mounted HSMs), utilizing M-of-N key escrow and Key Recovery Agents (KRAs) for emergency key recovery.
+
+Deploy Granular Protection & Data Controls: Analysts must configure full disk encryption (FDE) or volume encryption on all endpoints, combined with DBMS cell/column-level encryption (Always Encrypted) or TDE to shield sensitive database records from unauthorized administrative access. Password repositories must use salted hashes with PBKDF2 key stretching iterations, while sensitive datasets shared with external applications should employ tokenization or data masking for privacy compliance.
