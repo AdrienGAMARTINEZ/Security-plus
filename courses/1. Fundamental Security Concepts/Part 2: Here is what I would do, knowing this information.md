@@ -1,4 +1,4 @@
-Part 2: What i would do knowing these informations
+Part 2: Here is what I would do, knowing this information
 
 Conduct Gap Analysis: Evaluate organizational security against baseline frameworks, scoring current capabilities across domains like asset management, risk assessment, IAM, and data security to spot missing controls.
 
