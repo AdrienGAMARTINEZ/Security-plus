@@ -8,35 +8,35 @@ The course material was divided in 16 chapters:
 
 - [Fundamental Security Concepts](1.%20Fundamental%20Security%20Concepts.md)
 
-- Threat Types 
+- [Threat Types](2.%20Threat%20Types.md)
 
-- Cryptographic solutions 
+- [Cryptographic solutions](3.%20Cryptographic%20solutions.md)
 
-- Implement Identity and Access Management 
+- [Implement Identity and Access Management](4.%20Implement%20Identity%20and%20Access%20Management.md)
 
-- Secure Enterprise Network Architecture 
-
-- Secure Cloud Network Architecture 
-
-- Explain Resiliency and Site Security Concepts 
-
-- Explain Vulnerability Management 
-
-- Evaluate Network Security Capabilities 
-
-- Assess Endpoint Security Capabilities 
-
-- Enhance Application Security Capabilities 
-
-- Explain Incident Response and Monitoring Concepts 
-
-- Analyze Indicators of Malicious Activity 
-
-- Summarize Security Governance Concepts 
-
-- Explain Risk Management Processes 
-
-- Summarize Data Protection and Compliance Concepts
+- [Secure Enterprise Network Architecture](5.%20Secure%20Enterprise%20Network%20Architecture.md)
+  
+- [Secure Cloud Network Architecture](6.%20Secure%20Cloud%20Network%20Architecture.md)
+  
+- [Explain Resiliency and Site Security Concepts](7.%20Explain%20Resiliency%20and%20Site%20Security%20Concepts.md)
+  
+- [Explain Vulnerability Management](8.%20Explain%20Vulnerability%20Management.md)
+  
+- [Evaluate Network Security Capabilities](9.%20Evaluate%20Network%20Security%20Capabilities.md)
+  
+- [Assess Endpoint Security Capabilities](10.%20Assess%20Endpoint%20Security%20Capabilities.md)
+  
+- [Enhance Application Security Capabilities](11.%20Enhance%20Application%20Security%20Capabilities.md)
+  
+- [Explain Incident Response and Monitoring Concepts](12.%20Explain%20Incident%20Response%20and%20Monitoring%20Concepts.md)
+  
+- [Analyze Indicators of Malicious Activity](13.%20Analyze%20Indicators%20of%20Malicious%20Activity.md)
+  
+- [Summarize Security Governance Concepts](14.%20Summarize%20Security%20Governance%20Concepts.md)
+  
+- [Explain Risk Management Processes](15.%20Explain%20Risk%20Management%20Processes.md)
+  
+- [Summarize Data Protection and Compliance Concepts](16.%20Summarize%20Data%20Protection%20and%20Compliance%20Concepts.md)
 
 All these chapters have different sub chapters and labs. 
 You can click on each chapter to see what i learned, what i would do knowing these informations and the value for the business. 
