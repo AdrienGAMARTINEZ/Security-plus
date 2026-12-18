@@ -1,6 +1,6 @@
 # Security-plus
 
-I am currently working as an IT Officer in a financial firm CACEIS 9 to 5 during my learning. Working and studying for a certification at the same is challenging but my manager pushed me to study and helped me out to get it done even while working. Again, thank you Stephen! 
+I am currently working as an IT Officer in a financial firm CACEIS 9 to 5 during my learning. Working and studying for a certification at the same is challenging but my manager pushed me to study and helped me out to get it done. Again, thank you Stephen! 
 
 To prepare myself, I decided to buy the complete bundle from the CompTIA Security+ which included course materials, labs and prep questions. 
 
